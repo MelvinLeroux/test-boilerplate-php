@@ -122,5 +122,10 @@ return [
         'driver' => env('APP_MAINTENANCE_DRIVER', 'file'),
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
+    'unsplash_id' => [
+        'UNSPLASH_APPLICATION_ID' => env('UNSPLASH_APPLICATION_ID'),
+        'UNSPLASH_ACCESS_KEY' => env('UNSPLASH_ACCESS_KEY'),
+        'UNSPLASH_SECRET_KEY' => env('UNSPLASH_SECRET_KEY'),
+    ],
 
 ];
